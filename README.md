@@ -26,3 +26,4 @@ File `local.properties` dan konfigurasi lokal Android Studio tidak disertakan ag
 
 Saya sedang belajar menggunakan GitHub melalui HP Android.
 Proyek ini akan saya kembangkan dengan bantuan AI.
+ini kali ke 2 saya edit
