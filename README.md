@@ -21,3 +21,8 @@ Template dasar Android Studio menggunakan Kotlin dan Jetpack Compose.
 - `settings.gradle.kts` - konfigurasi Gradle dan module.
 
 File `local.properties` dan konfigurasi lokal Android Studio tidak disertakan agar aman dan portable.
+
+## Catatan Belajar GitHub
+
+Saya sedang belajar menggunakan GitHub melalui HP Android.
+Proyek ini akan saya kembangkan dengan bantuan AI.
